@@ -1,0 +1,748 @@
+DAILY NEWS DUMP
+Generated: 2026-04-17 06:49:51Z
+
+==================== BBC (UK only) ====================
+
+TITLE: Chris Mason: Mandelson nightmare haunts Starmer again
+SOURCE: BBC (UK only)
+URL: https://www.bbc.com/news/articles/c8dl8l5l008o?at_medium=RSS&at_campaign=rss
+PUBLISHED: Fri, 17 Apr 2026 00:40:43 GMT
+
+The prime minister's decision to send Lord Mandelson to Washington is like a horror film for Sir Keir Starmer, stuck on repeat.
+
+The whole saga has now cost another person their job – Sir Olly Robbins, the most senior civil servant in the Foreign Office.
+
+And there are some, both on the opposition benches and within the Labour Party, who think it might yet cost the prime minister his.
+
+Let me walk you through the extraordinary twists and turns of Thursday afternoon and evening.
+
+Shortly after 15:00 BST,the Guardian published its storysaying that Lord Mandelson had failed his security vetting clearance, but the decision had been overruled by the Foreign Office.
+
+I immediately made calls to the Foreign Office, Downing Street, the then Foreign Secretary David Lammy's team and the Cabinet Office. None of them engaged, for nearly three hours.
+
+Usually, when a story isn't right or has perhaps leapt to conclusions seen to be unreasonable, my phone will be ringing in seconds. But it didn't.
+
+The opposition parties quickly concluded there must be something in the Guardian's claims, and one after another they appeared in front of the cameras to claim the prime minister had misled the House of Commons, and if he had done so knowingly, he would have to resign.
+
+As I headed to our live camera to report on this for the BBC News at Six, a statement from the government appeared on my phone.
+
+Neither the prime minister nor any minister had any idea this was conclusion that had been reached, it said.
+
+Those opposition parties returned to the cameras and microphones.
+
+How on Earth could he have been so lacking in curiosity about the process, they asked.
+
+The prime minister will address Parliament, probably on Monday, to address this – and what he knew and when. I'm told he found out on Tuesday evening, as part of the government's process of going through documents about Lord Mandelson that Parliament has demanded are published.
+
+Sir Keir is, I understand, absolutely furious. Several figures we have spoken to who worked in No10 at the time insist they had no idea about all this. Friends of Morgan McSweeney, the prime minister's chief of staff at the time, say he didn't know either.
+
+And, incidentally, I'm told Lord Mandelson himself wasn't aware too.
+
+The suggestion in government is the Foreign Office knew, but didn't tell anyone – or at the very least failed to ensure that its own foreign secretary or the prime minister were informed.
+
+It is this that has led Sir Keir and the Foreign Secretary, Yvette Cooper, to give Sir Olly Robbins the heave ho. We are yet to hear from Sir Olly himself.
+
+Some have pondered if a subtlety here may be that the vetting advice wasn't definitive in its judgement, but the Foreign Office concluded it amounted to Lord Mandelson failing it and others did not. But that doesn't explain why that conclusion from the Foreign Office wasn't passed on.
+
+The BBC team has been in touch with Labour MPs to see what they make of all this.
+
+"I think we've now reached the stage where the prime minister was blissfully unaware is a good explanation. That's where we are," reflected one.
+
+"Lost for words," said another.
+
+"Surely the cabinet now see it's dead," said a third, a long-standing critic of Downing Street, about the prime minister's future, implying he should not have much of one in office.
+
+This is, quite frankly, the last thing the prime minister needs. And it won't be the last of all this.
+
+---
+
+TITLE: Finance ministers and top bankers raise serious concerns about Mythos AI model
+SOURCE: BBC (UK only)
+URL: https://www.bbc.com/news/articles/c2ev24yx4rmo?at_medium=RSS&at_campaign=rss
+PUBLISHED: Fri, 17 Apr 2026 06:25:34 GMT
+
+Finance ministers, central bankers and financiers have expressed serious concerns about a powerful new artificial intelligence (AI) model that could undermine the security of financial systems.
+
+The development of the Claude Mythos model by Anthropic has led to crisis meetings, after it found vulnerabilities in every major operating system and browser.
+
+Experts have warned that the model potentially has an unprecedented ability to identify and exploit cybersecurity weaknesses.
+
+Canadian Finance Minister François-Philippe Champagne told the BBC that Mythos had been discussed extensively by his peers at the key International Monetary Fund (IMF) meeting in Washington DC this week.
+
+"Certainly it is serious enough to warrant the attention of all the finance ministers," he said.
+
+"The difference with the Strait of Hormuz is that we know where it is and we know how large it is. The issue that we're facing with Anthropic is that it's an unknown, unknown.
+
+"It requires a lot of attention so that we have safeguards, and we have processes in place to make sure that we ensure the resiliency of our financial system."
+
+Top bankers are to be given access to the model in advance to test out their systems.
+
+The chief executive of Barclays, CS Venkatakrishnan, told the BBC: "It's serious enough that people have to worry.
+
+"We have to understand it better, and we have to understand the vulnerabilities that are being exposed and fix them quickly."
+
+He added that "this is what the new world is going to be" - referencing a much more connected financial system, with both opportunities and vulnerabilities.
+
+While developer Anthropic has said the model has already exposed multiple security vulnerabilities in some critical operating systems, financial systems and web browsers, governments and banks are being offered access in advance of its public release to help protect their own systems.
+
+Bank of England governor Andrew Bailey told the BBC the development had to be taken very seriously: "We are having to look very carefully now what this latest AI development could mean for the risk of cyber crime.
+
+"There is a development of AI, of modelling, which makes it easier to detect existing vulnerabilities in sort of core IT systems, and then obviously cyber criminals that the bad actors could seek to exploit them."
+
+The US Treasury confirmed it had raised the issue with its major banks encouraging them to test out their systems, before any public release of Mythos by Anthropic.
+
+Financial industry sources indicated that another prominent US AI company could soon release a similarly powerful model but without the same safeguards.
+
+James Wise, a partner at Balderton Capital, is chair of the Sovereign AI unit, a venture capital fund that will invest in British AI companies, backed by £500m of government funding.
+
+He said Mythos is "the first of what will be many more powerful models" that can expose systems' vulnerabilities.
+
+His unit is "investing in British AI companies that are tackling that - companies working in AI security and safety", he told the BBC's Today Programme.
+
+"We hope the models that expose vulnerabilities are also the models which will fix them."
+
+---
+
+TITLE: Harry and Meghan meet Bondi shooting survivors
+SOURCE: BBC (UK only)
+URL: https://www.bbc.com/news/articles/c625dd1zjy3o?at_medium=RSS&at_campaign=rss
+PUBLISHED: Fri, 17 Apr 2026 06:33:03 GMT
+
+The Duke and Duchess of Sussex have spoken to survivors and emergency responders from the Bondi Beach shooting, on the fourth day of their Australian visit.
+
+Volunteer lifeguards and community leaders met the couple at the beach in Sydney where 15 people were killed and 40 injured at a Hannukah event in December.
+
+The couple have been visiting eastern Australian cities, including Canberra and Melbourne.
+
+Prince Harry and Meghan arrived at Bondi Surf Bathers' Life Saving Club on Friday morning, where they spoke to Jessica Chapnik Khan and Elon Zizer, who both survived the shootings while shielding their children.
+
+Bondi lifeguards, who were hailed as heroes for protecting members of the public during the attack, also met the pair.
+
+Representatives of the Sydney Jewish Museum, which is opening an exhibition dedicated to the attack, also attended, describing Prince Harry and Meghan's visit as "really special".
+
+The couple were later welcomed by fans who had lined the steps of the Sydney Opera House, where they boarded a boat for a sailing event hosted by Invictus Australia.
+
+The couple met veteran Joel Vanderzwan at the harbour, who presented them with customised flip-flops featuring the messages 'G'day Hazza' and 'G'day Megs'.
+
+After accepting the gifts, Harry joked that he normally receives "budgie smugglers" from Invictus Australia.
+
+The couple then headed out onto the water on a vessel designed to be wheelchair-accessible, so injured veterans could board.
+
+In 2018, Prince Harry announced that Australia would host the Invictus Games during his royal tour, a competition he founded in 2014 for wounded military veterans.
+
+It is the couple's first trip to Australia since that 2018 tour.
+
+Michael Hartung, chief executive of Invictus Australia, described Harry and Meghan's return to Sydney Harbour as a "full-circle moment".
+
+The couple are no longer working royals and have been visiting the country in a private capacity.
+
+---
+
+TITLE: Rising value of Pokémon cards sparks smash and grab crime spree
+SOURCE: BBC (UK only)
+URL: https://www.bbc.com/news/articles/c4gvvnpl5kno?at_medium=RSS&at_campaign=rss
+PUBLISHED: Thu, 16 Apr 2026 23:01:59 GMT
+
+A series of smash-and-grab robberies have hit Pokémon card shops across the UK as the increasingly popular collectible cards soar in value.
+
+Celestial Collectables in Warrington, Cheshire is one of the latest stores to be targeted after robberies in Rugby, Bristol, Bournemouth, Peterborough and Nottingham among others in recent weeks.
+
+Shops have seen stock worth tens of thousands of pounds stolen. Cheshire Constabulary told the BBC it was in contact with police in the north west and around the UK about the issue.
+
+Pokémon cards have been collected and traded for 30 years but since Covid, they have attracted more attention online, with some of the rarest selling for huge sums.
+
+A recent auction by specialist auction house Stanley Gibbons Baldwins saw over £1.5m in "Pokémon assets" change hands.
+
+While most cards are not worth thousands of pounds, high-profile sales of the rarest items have driven both collector and investor interest.
+
+Earlier this year, the YouTuber, wrestler and boxer Logan Paul auctioned an ultra-rare, high-quality Pikachu card for a record-shattering $16.5m (£12m).
+
+However, as the value grows so does the cards' appeal to criminals.
+
+"Some of these thieves, they don't know what they're taking," said Roy Raftery, trading card expert at Stanley Gibbons Baldwins.
+
+He has personally brokered Pokémon sales worth over £2m, including an £84,000 Pokémon Trainer, a £442,800 Charizard and an £832,000 Pikachu Illustrator.
+
+He said: "Thieves know Pokémon is lucrative, they just know Pokémon is worth taking now. And they think it's an easier target than robbing a bank or robbing a jewellery shop."
+
+Just this week, Wiltshire Police said a shop in Trowbridge had been burgled "during which a substantial amount of Pokémon cards and other items were stolen".
+
+Unfortunately, Chris Grundy has had first-hand experience of this.
+
+The owner of Celestial Collectables in Warrington said: "They pulled up outside the shop in a transit van, they moved the cameras up with brushes and knocked the glass panel through.
+
+"Then in pretty much four minutes they ransacked the whole shop."
+
+He discovered that his business was the latest Pokémon card shop to be hit when a customer called him late at night to say the window had been smashed in.
+
+"Luckily enough all the cash and higher value stock goes into the safe," he said.
+
+"Most of what they stole were graded cards, a load of single cards and a load of sealed, foiled packs. Collection boxes ranging from £40 to £300."
+
+In total, Grundy believes around £60,000 of stock was taken.
+
+He is well aware that Celestial Collectables is only one of a number of shops selling Pokémon cards to be burgled.
+
+Trove UK in Bournemouth saw £30,000 worth of products taken in a similar smash and grab.
+
+Full Fire TCG in Gloucester had £25,000 worth of goods stolen. Another retailer in Peterborough reported that it had lost around £80,000 worth of cards and collectibles to thieves.
+
+Detective Inspector Liam Keenan from Cheshire Constabulary is aware the robbery in Warrington is just one of a series of similar attacks.
+
+"While we've only had one incident here in Cheshire, we are aware of others and have linked in with our north west counterparts, along with force areas across the country," he told the BBC.
+
+While this is a story of small retailers being targeted by thieves willing to smash up their shops in order to steal their cards, it is also one of community.
+
+In the days after the break-in, Celestial Collectables saw nearby trading card shops donating stock and even children bringing in their own card collections to donate.
+
+Grundy said: "We've had people giving us cards, building furniture and cleaning up. A few younger kids coming in with their cards, worth maybe only £3 but to us it meant so much, it made such a difference. It was amazing."
+
+One thing that makes these robberies even more distressing is that so many of these retailers are passion projects first and foremost, opened and staffed by people with a genuine love for collectible cards like Pokémon.
+
+"We were fortunate that only about £2,000 worth was stolen from our premises," said Sam Jackway, owner of Card Catcher Shop in Bristol.
+
+"But the distress and mental health complications for myself and staff have been pretty bad."
+
+His store was broken into in the early hours of Easter Sunday.
+
+"I actually saw them break in live as our camera system sent me an alert saying there was movement in the shop. We have an audible alarm system, a floodlight and cameras that alert to issues in the shop.
+
+"[They] spent only five minutes collecting items and were spooked by the rest of the security systems. The police and I arrived only minutes after they left."
+
+Chris Grundy said he has now upgraded security at Celestial Collectables and warned other card retailers and even personal collectors that they need to consider how they keep their cards safe.
+
+"We've massively upgraded our security, different machines, motion detectors, the lot. It's just needed now," he said.
+
+"This was heartbreaking but as a business, as a community we'll come back from it. We love Pokémon."
+
+---
+
+TITLE: Peacock terrorises 92-year-old farmer's chickens
+SOURCE: BBC (UK only)
+URL: https://www.bbc.com/news/articles/cly6p86d4ljo?at_medium=RSS&at_campaign=rss
+PUBLISHED: Fri, 17 Apr 2026 04:51:41 GMT
+
+A peacock had to be captured after it terrorised a 92-year-old farmer's chickens.
+
+Tom Walne, or Farmer Tom as he is more affectionately known across Suffolk, said the peacock appeared at his farm near Copdock on Monday.
+
+While initially the bird was getting along with his chickens, things took a turn and the bird decided to cause mayhem and chase after the cockerels.
+
+Farmer Tom's wife, Sandy Walne, asked a friend to appeal on social media to find the peacock's owner and while no-one has come forward, Easton Farm Park near Woodbridge agreed to take the bird for the time being.
+
+Sandy said her husband had phoned her up on Monday, "ever so excited" and revealed they had a new addition at the farm in the form of the peacock.
+
+The bird initially was enjoying time with the chickens, but by the next day he decided he had enough of his  friends in the coop.
+
+"On Tuesday morning he was still here and when I let the chickens out he just went loopy," Farmer Tom said.
+
+"He flew at the chickens, eventually he separated the cockerel from the hens and he chased the cockerel."
+
+Farmer Tom believed the peacock was asserting his dominance and despite the bird running riot on his land, he was able to capture it and get it safely in a pen.
+
+"He thinks he rules the roost," Sandy added.
+
+"He chases the cockerel all over everywhere so we've had to shut him up."
+
+A friend of the couple put a message out on Facebook at the start of the week in an attempt to find if anyone owned the bird, but Farmer Tom said there had been no leads.
+
+"Sandy's made lots of phone calls because we were told he was found at the farm over yonder," he continued.
+
+"The outcome of that was yes they did have a peacock there and they do reckon this is the [same] one.
+
+"He turned up there unannounced and they were pleased to get rid of him."
+
+Farmer Tom added: "He's a nice looking bird and it'd be nice to say, 'Well I've got a peacock down there on my land', especially when I come here, sit and watch the chickens, and the wild birds.
+
+"But I can't have him here if he's going to chase my chickens away."
+
+The bird was taken to Easton Farm Park on Thursday after the ordeal caused the bird some stress and if he settles over the next few days it is likely he will stay at the park.
+
+Do you have a story suggestion for Suffolk? Contact us below.
+
+Follow Suffolk news onBBC Sounds,Facebook,InstagramandX.
+
+---
+
+
+
+
+==================== CNN (US only) ====================
+
+TITLE: Fulton County, Georgia, jail leadership resigns after inmate's death and accusations of unsanitary conditions
+SOURCE: CNN (US only)
+URL: https://www.cnn.com/2023/04/18/us/fulton-county-jail-leadership-resignations-lashawn-thompson-death/index.html
+PUBLISHED: Tue, 18 Apr 2023 15:08:03 GMT
+
+Three officials at the Fulton County, Georgia, jail have stepped down amid aninvestigationinto the death of an inmate whose family said washousedin a filthy, bug-infested cell that “was not fit for a diseased animal.”
+
+The Fulton County Jail’s chief jailer and two assistant chief jailers submitted their resignations at the request of Sheriff Patrick “Pat” Labat during an executive staff meeting over the weekend, a statement from the sheriff’s office said without naming them.
+
+“It’s clear to me that it’s time, past time, to clean house,” Labat said in theMonday statementannouncing “sweeping changes” at the facility.
+
+The resignations come as the family of Lashawn Thompson demands a criminal investigation into his September 2022 death at the jail in Atlanta and for a new facility to be built.
+
+Related articleFamily says deplorable conditions and insect bites in Atlanta jail contributed to inmate's death
+
+Thompson’s family said his death was the result of unsanitary conditions at the jail and complications from insect bites. “The cell he was in was not fit for a diseased animal. This is inexcusable and it’s deplorable,” family attorney Michael Harper said at a news conference last week while holding photos that purportedly showed the conditions of Thompson’s jail cell.
+
+“The manner and cause of death was listed as ‘undetermined’ by the county medical examiner. A full investigation was launched into the circumstances surrounding Mr. Thompson’s death,” the Fulton County Sheriff’s Office said in astatementThursday.
+
+Due to health privacy regulations, the sheriff’s office couldn’t share any information about Thompson’s health condition when he was arrested, “or what decisions he made regarding his right to accept or refuse medical care,” the statement said.
+
+Labat asked for the jail officials’ resignations after reviewing preliminary evidence gathered during the internal investigation, he said in the Monday statement.
+
+“Collectively, the executive team that’s been in place has more than 65 years of jail administration and law enforcement experience. When leveraged at its very best, that experience can be invaluable. However, it can also lend itself to complacency, stagnation & settling for the status quo,” the statement read.
+
+Additionally, the sheriff’s office is “reviewing all legal options to change medical vendors and enter into a new contract with a provider that can effectively, consistently and compassionately deliver the best standard of care,” the statement said.
+
+On Friday, the sheriff’s office said “several immediate actions” had already been taken, including a $500,000 emergency expense “to address the infestation of bed bugs, lice and other vermin” within the jail. A process to transfer more than 600 inmates to other counties “in an effort to help relieve overcrowding, at an average cost of approximately $40K/day,” had also begun, the sheriff’s office said.
+
+Thompson had been at the jail for about three months prior to his death and was housed in the psychiatric wing because he suffered from mental health issues, Harper, the family attorney said. He was being held on a misdemeanor assault charge.
+
+The 35-year-old was born in Winter Haven, Florida, and had been living in Atlanta off and on in recent years, his brother, Brad McCrae, said at the news conference. Thompson loved listening to music and cooking, McCrae said.
+
+Related article600-plus inmates to be transferred as Fulton County, Georgia, jail deals with overcrowding and outbreak of bedbugs and vermin
+
+When asked by a reporter what he thought when he saw images of his brother’s body and the conditions of his cell, McCrae said, “It was heartbreaking because nobody should be seen like that. Nobody should see that. But the first thing that entered my mind wasEmmett Till.”
+
+The internal Office of Professional Standards investigation and one being conducted by the Atlanta Police Department, which was the responding agency, are underway, the sheriff’s office said Monday. “Once those investigations are completed, the full investigative package will be handed over to the Georgia Bureau of Investigations for review,” the statement read.
+
+“The final investigative report will not ease the family’s grief or bring their loved one back, but it is my hope and expectation that it provides a full, accurate and transparent account of the facts surrounding Mr. Thompson’s death so that it provides all of the answers they are seeking and deserve,” Labat said in the statement.
+
+---
+
+TITLE: He was free for 2 years. Now Crosley Green is back in prison for a crime he says he didn't commit
+SOURCE: CNN (US only)
+URL: https://www.cnn.com/2023/04/17/us/crosley-green-prison-return/index.html
+PUBLISHED: Mon, 17 Apr 2023 22:45:49 GMT
+
+A Florida man who served three decades behind bars for a murder he says he didn’t commitreturned to prisonMonday after spending the past two years building a life outside prison walls.
+
+Since his conditional release in 2021 amid appeals,Crosley Green, 65, had held a job at a machine grafting facility, attended church and spent time with his grandchildren. He even fell in love.
+
+“I’ve been with this man for two years,” his fiancée, Kathy Spikes, told CNN. “To not be able to have a 5 o’clock phone call to say, ‘I’m home,’ for me to say, ‘What do you want for dinner,’ that’s what I’m anxious about.”
+
+His return to prisoncame about two weeksafter US District Judge Roy Dalton ruled he must turn himself in to the authorities by April 17 to resume his life sentence.
+
+Green surrendered to Florida’s Department of Corrections at 5 p.m. Monday, according to his attorneys. He was accompanied by Spikes, family members and his lawyers Keith Harrison and Jeane Thomas, who have represented him pro bono for 15 years.
+
+Green wasallowed to leave prison on conditional releasein 2021, about three years after a federal court in Orlando overturned his conviction. The state of Florida appealed that decision and won last year, and Green’s conviction was reinstated. Dalton allowed Green to remain free while he exhausted his legal options. Green’s legal team petitioned the US Supreme Court, but in late February the court declined to hear his case.
+
+Related articleA federal appeals court says Crosley Green's disputed murder conviction can stand, but the 64-year-old has no intention of giving up the fight
+
+“I can’t be angry at no one,” Green told CNN. “I don’t want no one else to be angry at no one. Anger isn’t going to take you nowhere. Ain’t going to do (anything) but harm you. I’m happy. I’m not happy about going back. I’ve got my future wife, I’ve got my friends that came up here with me. I’ve got my family.”
+
+Green was convicted in the 1989 shooting death of 21-year-old Charles Flynn. Green, who is Black, was sentenced to death byan all-White jury, then resentenced to life in prison in 2009 due to a technicality related to the sentencing phase of his trial.
+
+In 2018, Judge Dalton ruledprosecutors had improperly withheld evidencethat police at one point suspected someone else was the shooter. But late last year, the 11th Circuit Court of Appeals disagreed and reinstated Green’s conviction, saying the withheld evidence was not material to the case.
+
+Green’s only options for remaining out of prison now are clemency or parole, according to his legal team.
+
+“We think he’s an outstanding candidate for parole,” Thomas said. “He’s demonstrated that in the last two years he’s been under supervised release. He’s been an incredibly successful person on the outside with his work, his church and his family.”
+
+Thomas has pointed out that clemency is not the same as exoneration. She says it is just a mechanism through which the state decides someone has served enough time behind bars to be released.
+
+Since his release, Green has worn an ankle monitor and been “a model citizen,” according to Thomas.
+
+“For 15 years now, we have believed wholeheartedly, 100 percent in the innocence of our client,” Thomas said. “As lawyers, we have to believe that the justice system will get it right. We’re going to keep fighting. This is a grave injustice. And we just believe that eventually we will get it right.”
+
+Despite the latest ruling, Green remains optimistic in his fight to prove his innocence. In a statement shared by his lawyers with CNN, he said, “To me, it’s just another part of what I’m going through now to get my freedom. That’s all it is.”
+
+He further attributed his perseverance to his faith in comments to CNN.
+
+“If everyone can just believe in themselves the way I believe in myself, with the Lord, then you can understand and say the things that I can say by not letting anything come between you and your faith,” he said.
+
+Eliott C. McLaughlin contributed to this report.
+
+---
+
+TITLE: Tennessee Air National Guardsman applied to be a hitman online, the FBI says. It was a spoof website and now he's facing charges
+SOURCE: CNN (US only)
+URL: https://www.cnn.com/2023/04/17/us/tennessee-air-national-guardsman-hitman-online-application/index.html
+PUBLISHED: Mon, 17 Apr 2023 09:06:12 GMT
+
+A Tennessee Air National Guardsman is facing charges after applying to be a hitman on a spoof “rent-a-hitman” website, according to the Department of Justice.
+
+Josiah Ernesto Garcia, 21, was charged Thursday after submitting an employment inquiry to the website rentahitman.com, which is a parody site that includes “testimonials” from purportedly satisfied hit-man customers.
+
+The website was originally created in 2005 to “advertise a cyber security startup company,” the Justice Department said in anews release. “The company failed and over the next decade it received many inquiries about murder-for-hire services.”
+
+Garcia indicated in February that he had “military experience, and rifle expertise” and requested an “in depth job description,” according to a criminal complaint filed Thursday.
+
+“Garcia followed up on this initial request and submitted other identification documents and a resume, indicating he was an expert marksman and employed in the Air National Guard since July 2021. The resume also indicated that Garcia was nicknamed “Reaper,” which was earned from his military experience and marksmanship, the Department of Justice said in the news release.
+
+Garcia sent another follow-up email days later,saying he didn’t hear back after submitting a resume, according to the complaint.
+
+According to investigators, Garcia wrote in the email, “Why I want this Job* Im looking for a job, that pays well, related to my military experience (Shooting and Killing the marked target) so I can support my kid on the way. What can I say, I enjoy doing what I do, so if I can find a job that is similar to it, (such as this one) put me in coach!”
+
+After Garcia sent more follow-up emails, the website owner – at the direction of the FBI – responded with an email saying, “Josiah, a Field Coordinator will be in touch in the near future. You will receive a message when they are ready. Timing is based on client needs,” according to the complaint.
+
+On April 5, an FBI undercover agent contacted Garcia for a phone interview, during which he asked, “How soon can I start?” and “What do the payments look like?” according to the complaint.
+
+The undercover agent asked Garcia if he was comfortable with taking fingers or ears as trophies or performing torture at a client’s request.
+
+“If it’s possible and in my means to do so, I’m more than capable,” Garcia said, according to the complaint.
+
+In an in-person meeting with the undercover agent on Wednesday, Garcia “was presented with a ‘target package’ consisting of photographs and a description of a fictional target’s name, weight, age, height, address, and employment information,” the complaint said.
+
+Garcia was told the target was the client’s husband, who was abusive to her, and that the client was paying $5,000 for the job with a down payment of $2,500, the complaint said.
+
+“After agreeing to the terms of the murder arrangement, Garcia asked the agent if he needed to provide a photograph of the dead body,” according to the Justice Department release. “Garcia was then arrested by FBI agents, who in a subsequent search of his home, recovered an AR style rifle.”
+
+Garcia is charged with the use of interstate commerce facilities in the commission of murder-for-hire. He faces up to 10 years in prison if convicted, the Justice Department said.
+
+CNN has been unable to reach Garcia’s attorney for comment. Garcia is set to appear in court on Tuesday afternoon.
+
+CNN has reached out to the Air National Guard for comment.
+
+---
+
+TITLE: Family of victim and survivors of Indianapolis FedEx mass shooting file lawsuit against gun magazine manufacturer and distributors
+SOURCE: CNN (US only)
+URL: https://www.cnn.com/2023/04/16/us/lawsuit-indianapolis-fedex-mass-shooting/index.html
+PUBLISHED: Mon, 17 Apr 2023 18:54:28 GMT
+
+The family of a victim and several survivors of a mass shooting at a FedEx facility in Indianapolis filed a lawsuit against companies involved in the manufacturing, marketing and sale of the high capacity magazine used by the gunman who killed 8 people and injured several others in 2021.
+
+The federal lawsuit, filed in US District Court in the Western District of New York, targets a gun distributor and magazine manufacturers, and alleges the companies recklessly marketed and sold their products to impulsive young men at risk of violence.
+
+The gunman in the April 15, 2021, attack, Brandon Hole, 19, waspreviously employed at the facilityand opened fire on his former coworkers before killing himself. About a year before the attack, Hole browsed White supremacist websites,CNN previously reported. His mother contacted the police in March 2020 because she was worried about his behavior and threatening statements he’d made after he purchased a gun, according to police.
+
+Related articleA year before the Indianapolis FedEx mass shooting, the gunman browsed White supremacist websites, police say
+
+The lawsuit was filed Thursday on behalf of the estate of Jaswinder Singh, who was killed during the shooting, Harpreet Singh, who was injured, and his wife Dilpreet Kaur, and Lakhwinder Kaur, who was also injured in the attack. They are each seeking at least $75,000 from the lawsuit and are asking for a jury trial, according to the complaint.
+
+The lawsuit targets American Tactical Inc., an American firearms importer, manufacturer and seller, along with the company’s president and the director of marketing and purchasing. Schmeisser GmbH, a German firearms manufacturer; and 365 Plus d.o.o., a Slovenian company that designs, produces and distributes firearms accessories and other tactical equipment are also listed as defendants.
+
+The three companies were involved in the manufacturing, marketing and sale of the 60-round high-capacity magazines that “have been used repeatedly to slaughter and terrorize Americans in horrific mass shootings since long before April 2021,” the lawsuit says.
+
+The lawsuit claims these companies made these magazines easily accessible to Hole and targeted their marketing campaign to “a consumer base filled with impulsive young men who feel they need to harm others in order to prove their strength and who have militaristic delusions of fighting in a war or a video game.”
+
+“This case is about what happens when companies recklessly design, market, sell, and distribute these accessories to the general public—indiscriminately—and without adherence to reasonable safeguards,” the lawsuit reads.
+
+American Tactical declined to comment to CNN about the lawsuit. Lawyers for the other defendants did not immediately respond to requests.
+
+Schmeisser GmbH manufactured the magazine used in the mass shooting and distributed it in the US through American Tactical and 365 Plus, the lawsuit claims.
+
+“The high capacity of the magazine emboldened the shooter to commit the attack, knowing he had the ability to fire 60 rounds continuously without the need to pause to reload,” the lawsuit says.
+
+The complaint says American Tactical promoted marketing videos that show men dressed in tactical vests similar to what Hole wore during the 2021 attack as they fire “a constant stream of bullets at unseen targets in various offensive, tactical operations.”
+
+Related articleFamilies of FedEx shooting victims file lawsuit nearly one year after deadly shooting at Indianapolis facility
+
+The lawsuit alleges the firearm companies placed an “unreasonably dangerous product on the market without sufficient safeguards to prevent its foreseeable unlawful use.”
+
+The Brady Center to Prevent Gun Violence, the gun control advocacy organization that employs two of several lawyers representing the plaintiffs, wrote in a statement to CNN the nonprofit is “trying to achieve justice for these survivors and their family, and hold American Tactical, Inc. accountable for their irresponsible marketing and sales practices.”
+
+“If you decide to sell such highly lethal products to the general public anyway, you need to be very careful about who you’re selling them to. As we allege in our complaint, defendants here have instead taken a hard turn and specifically marketed their highly lethal products to a dangerous class of individuals,” said Philip Bangle, the Brady Center’s senior litigation council.
+
+---
+
+TITLE: GOP prepared to block vote to replace Feinstein on Senate Judiciary
+SOURCE: CNN (US only)
+URL: https://www.cnn.com/2023/04/18/politics/schumer-senate-feinstein-vote-cardin/index.html
+PUBLISHED: Tue, 18 Apr 2023 22:03:13 GMT
+
+Republicans on Tuesday formally blocked a request from Senate Majority Leader Chuck Schumer to temporarily replace Sen. Dianne Feinstein on the Judiciary Committee, something Democrats hoped to do in order to advance stalled judicial nominations.
+
+Senate Democrats are seeking to temporarily replace Feinstein on the powerful panel that processes judicial nominees as the California Democrat remains absent, recovering from shingles.
+
+Senate Republicans, however, have made clear that they have been prepared to block Democratic efforts to replace Feinstein on the committee, ratcheting up pressure on the 89-year-old California Democrat to resign or return quickly.
+
+Feinstein’s return date is still unclear and sheasked just last weekto be “temporarily” replaced on the committee as she recovers.
+
+Schumer introduced his motion on Tuesday by talking about his friendship with Feinstein, and highlighting her accomplishments.
+
+“Today, I am acting not just as Leader but as Dianne’s friend, in honoring her wishes, until she returns to the Senate,” Schumer said.
+
+GOP Sen. Lindsey Graham, the top Republican on the Senate Judiciary Committee, objected to Schumer’s request, though he also praised the California Democrat. He argued that Schumer’s move is to get more judges confirmed.
+
+“She’s a dear friend and we hope for her speedy recovery and return back to the Senate. With all due respect, my colleague, Senator Schumer, this is about a handful of judges that you can’t get the votes for,” Graham said.
+
+Democrats could still force a vote to replace the Feinstein, but that would require the support of 10 Republicans and it’s unlikely they would use a lot of valuable floor time for something with little chance of success.
+
+Feinstein, who has already announced she’s not seeking reelection, initially said she expected to return to Washington “by the end of the March work period,” but that her return got “delayed due to continued complications related to my diagnosis.”
+
+She recently said she plans to return “as soon as possible once my medical team advises that it’s safe for me to travel.”
+
+Cardin told CNN Tuesday he had discussed with Schumer being the temporary replacement on the committee but that he had not discussed the decision with Feinstein.
+
+The Maryland Democrat said he and Feinstein have not spoken since she’s been out of the Senate and that it is his understanding that this is only a temporary move until she returns.
+
+“I recognize the importance of the numbers on the committee, and this way we can be able to conduct business. I look at this as a way of dealing with a current situation,” Cardin said.
+
+Democratswould need 60 votes to replace Feinsteinon the panel, but senior Republicans in leadership and on the committee made clear Monday that they would not give them the votes to do that. If Feinstein does not return soon, at least 12 nominees, or possibly even more, could be stalled.
+
+If Democrats are unable to replace Feinstein or if she does not return to Washington soon, they could see key agenda items thwarted – both on the committee and on the Senate floor.
+
+Asked if the California Democrat should consider resigning if she can’t return by May, Schumer responded that he’s “hopeful” she will return “very soon.”
+
+“Look, I spoke to Senator Feinstein just a few days ago and she and I are both very hopeful that she will return very soon,” Schumer said at his weekly policy press conference in the US Capitol.
+
+Feinstein announced in February that shewould not run for reelection,and a number of Democrats have already launched campaigns for her seat in 2024 in what is shaping up to be a competitive primary.
+
+Many congressional Democrats have remained largely supportive of her decision to remain in office while absent from the Capitol as she recovers from shingles.
+
+But Feinstein has faced calls to resign from two House Democrats – and if Democrats are not able to replace her on the committee, that number could start to grow.
+
+Senate Judiciary Chairman Dick Durbinrecently acknowledged to CNNthat Feinstein’s absence had slowed down the party’s push to confirm nominees. But Durbin has stopped short of calling on Feinstein to resign, saying he hopes that Republicans will help to temporarily replace her on the committee and recognize that “the rain can fall on both sides of the road.”
+
+Asked if her absence has longer ramifications for the Democrats’ ability to confirm nominees, the Illinois Democrat said, “Yes, of course it does,” pointing to the long process of getting nominees scheduled for votes during precious floor time.
+
+Republican Sen. John Cornyn, a senior member on the Judiciary Committee and close adviser to McConnell, told CNN that he opposes the effort to replace Feinstein on the panel.
+
+“I don’t think Republicans can or should help President Biden’s most controversial nominees,” the Texas Republican said. “I support having Sen. Feinstein come back as soon as she can. But this effort to confirm controversial and in many instances largely unqualified nominees, I don’t think you can expect any Republican cooperation.”
+
+This story has been updated with additional information.
+
+CNN’s Manu Raju and Alayna Treene contributed.
+
+---
+
+
+
+
+==================== NBC (US only) ====================
+
+TITLE: Singer D4vd arrested in the murder of teen months after she was found dead in trunk of his Tesla
+SOURCE: NBC (US only)
+URL: https://www.nbcnews.com/news/us-news/singer-d4vd-arrest-celeste-rivas-found-trunk-tesla-rcna245170
+PUBLISHED: Fri, 17 Apr 2026 00:36:41 GMT
+
+The singer D4vd was arrested on suspicion of murder in connection with the death of a teenage girl whosedecomposed body was found in the trunk of his abandoned Tesla last year, authorities in Los Angeles said Thursday.
+
+Subscribe to read this story ad-free
+
+Get unlimited access to ad-free articles and exclusive content.
+
+D4vd, 21, the “Romantic Homicide” singer whose real name is David Anthony Burke, was being held without bail, the Los Angeles Police Department said in a statement.
+
+The case will be presented to the Los Angeles County District Attorney's Office on Monday, police said. The prosecutor's office said Thursday that its major crimes division will review the case.
+
+Attorneys for the entertainer said they were prepared to "vigorously defend David’s innocence.”
+
+“Let us be clear — the actual evidence in this case will show that David Burke did not murder Celeste Rivas Hernandez and he was not the cause of her death," attorneys Blair Berk, Marilyn Bednarski and Regina Peter said in a statement Thursday night after his arrest. "There has been no indictment returned by any grand jury in this case and no criminal complaint filed. David has only been detained under suspicion.”
+
+Burke was arrested shortly after 4:30 p.m. at a house on Marmont Avenuein the Hollywood Hills, LAPD Capt. Scot Williams said.
+
+"We did the best we can to keep tabs on him, but once we developed probable cause to arrest him for murder, then we were on him pretty diligently,” Williamstold the California Postin a statement he confirmed to NBC News.
+
+On Sept. 8, police found the remains of Celeste Rivas Hernandez, 14, in the trunk of a Tesla impounded at Hollywood Tow. Officers were called to the lot because of a foul odor coming from the vehicle.
+
+Inside a black cadaver bag in the vehicle's trunk, officers found a decomposed head and torso, according to court filings associated with a grand jury investigation. A second bag contained dismembered body parts.
+
+The filings say Burkewas the target of the investigation.
+
+It isn't clear how Celeste died. The medical examiner’s office said last year that it couldn't release details about her cause and manner of death because of a security hold sought by police.
+
+The agency didn’t immediately respond to a request for comment Thursday.
+
+Celeste was reported missing from Lake Elsinore, southeast of Los Angeles, in 2024, according to the Riverside County Sheriff’s Office.
+
+The Los Angeles County medical examiner said she was wearing black leggings, a tube top, a yellow metal chain bracelet and stud earrings when she was found. Law enforcement sources told NBC News that the remains weren’t intact. The medical examiner said it appeared she had been dead in the car for an extended period of time.
+
+When news of the remains’ being found broke, Burke was on his Withered World Tour. A spokesperson said at the time that he was aware of what had happened and was “fully cooperating with the authorities.”
+
+Burkelater canceledthe rest of his U.S. tour.
+
+Andrew Blankstein is an investigative reporter for NBC News. He covers the Western U.S., specializing in crime, courts and homeland security.
+
+Tim Stelloh is a breaking news reporter for NBC News Digital.
+
+Minyvonne Burke is a senior breaking news reporter for NBC News.
+
+---
+
+TITLE: Timothy Busfield told detective allegations of child sex abuse were 'disgusting,' audio shows
+SOURCE: NBC (US only)
+URL: https://www.nbcnews.com/news/us-news/actor-timothy-busfield-told-detective-allegations-child-sex-abuse-disg-rcna332269
+PUBLISHED: Thu, 16 Apr 2026 23:44:56 GMT
+
+Authorities in New Mexico released audio of actorTimothy Busfieldtelling a detective that he never did anything sexual with two young boys on the set of a show he directed and calling the allegations “disgusting.”
+
+Subscribe to read this story ad-free
+
+Get unlimited access to ad-free articles and exclusive content.
+
+The audio,obtained by NBC affiliate KOB of Albuquerque, is from a phone call in November between Busfield and a detective in Albuquerque who said he was investigating a report from a child about something that was alleged to have happened on the set of “The Cleaning Lady.”
+
+A grand jury in Bernalillo County indicted Busfield, 68, in February on four counts of criminal sexual contact with a child. According to the indictment, the contact is alleged to have occurred on multiple occasions from 2022 to 2024.
+
+Busfield and his attorneys have denied the allegations and described them as a revenge plot manufactured by the boys’ parents, who they said were upset after the children lost their roles in “The Cleaning Lady.”
+
+A judge orderedBusfield released on his own recognizancein January while he awaits trial. An attorney for Busfield, Stanton "Larry" Stein, said he was "delighted" that the audio was released, saying it was "completely exculpatory."
+
+"You don't talk to police if you've done something wrong," Stein said. "He knows he didn't do anything wrong."
+
+In the phone call, which was recorded on the detective's body camera, Busfield says it was “highly likely” that he would have picked the boys up or tickled them. He wanted a “playful environment,” he said, adding that their father would tell them to “go hug Uncle Tim.”
+
+“They didn’t really want to, and it was never a serious hug,” he said, adding that the interaction was awkward for him and the boys.
+
+“I would treat them like a coach,” Busfield said. “That was my job.”
+
+At one point in the conversation, Busfield’s wife, actor Melissa Gilbert, identified herself as a “former kid actor” and said it was standard practice to become friendly with child actors to build trust and help them open up on screen.
+
+In the call, Busfield also mentioned an independent investigation that Warner Bros. commissioned to look into the allegations. The investigator from the law firm that conducted the probe has said she found no evidence to support the claims that Busfield engaged in inappropriate conduct or was alone with the boys on the set of "The Cleaning Lady."
+
+Busfield directed several episodes of the Fox series, which was filmed in Albuquerque and ended last year after four seasons.
+
+Bernalillo County Deputy District Attorney Savannah Brandenburg-Koch has described the allegations as specific, detailed and part of “pattern of conduct” that included past allegations of inappropriate touching and sexual assault made against Busfield by other womenand a teenager.
+
+Those allegations did not result in criminal charges. At a hearing in January, the judge overseeing the child sex abuse casefound that there was no evidence of a pattern of conduct. A lawyer for Busfield, Larry Stein, has described some of the past allegations as “unproven” and “totally irrelevant” to the New Mexico case.
+
+Tim Stelloh is a breaking news reporter for NBC News Digital.
+
+---
+
+TITLE: More Americans are bulking up on meat as RFK Jr. declares 'war on protein is over'
+SOURCE: NBC (US only)
+URL: https://www.nbcnews.com/health/health-news/americans-are-eating-meat-industrys-health-claims-rcna267122
+PUBLISHED: Sat, 11 Apr 2026 09:30:40 GMT
+
+Protein-hungry shoppers are buying more meat with their health top of mind. Health experts, however, wish they’d think beyond the butcher counter.
+
+Subscribe to read this story ad-free
+
+Get unlimited access to ad-free articles and exclusive content.
+
+More than three-quarters of U.S. consumers saw meat and poultry as “part of a healthy, balanced diet” last year, up from 64% in 2020, according to anannual surveyfrom food industry groups FMI and the Meat Institute, released last month. Forty-five percent are “actively trying to prepare more meals containing meat or poultry,” while another 31% are “doing so off and on,” the survey found.
+
+The unifying factor behind these increases? Protein. It’s “firmly at the center of consumer interest,” the report said.
+
+Meat Institute CEO Julie Anna Potts said in a statement that the data “reinforces meat’s clear and irreplaceable role” in providing consumers with “healthy, convenient, affordable meals.” The trade group, which declined interview requests from NBC News, has longpitched the same argumentto policymakers. Itcheered the updated U.S. dietary guidelinesunveiled in January that recommend more protein, especially meat and full-fat dairy. And when the report was released at the industry’s Annual Meat Conference last month, Health SecretaryRobert F. Kennedy Jr. was thereas a featured guest.
+
+The protein crazehas been in full swingfor several years. But with the trend going strong and a fresh boost from federal officials — in February, Kennedyposted on Xthat “the war on protein is over” and “beef is back on the menu” — health experts worry people are overfixating on protein in general and meat-based sources of it in particular.
+
+A spokesperson for the Department of Health and Human Services said in a statement that the updated dietary guidelines “are the first to emphasize optimal consumption of protein through nutrient dense sources including red meat, poultry, seafood, dairy, and legumes.”
+
+Erin Hennessy, a Tufts University nutritionist, said that “protein isn’t bad for you,” adding that she isn’t urging everyone to go vegetarian. Some people do need more protein, including those who are aging, pregnant or losing weight, whether through dieting or GLP-1 drugs.
+
+“But protein intake and health, especially as it relates to an individual, is not a linear relationship, and that’s the misperception that people have,” Hennessy said.
+
+Meat is indeed packed with protein, but it comes with some well-established health drawbacks.
+
+“Saturated fat we’ve known about for decades,” said Dr. Sarah C. Hull, a cardiologist at Yale Medicine. It’s common in red meat and contributes to increasing LDL cholesterol levels, hardening the blood vessels and, in turn, raising the risk of heart attack or stroke.
+
+Moreover, “all mammalian meat tends to be very inflammatory,” said Hull, who studies the diet-related risks of heart disease and cancer. “More recently we’ve come to understand that the many pro-inflammatory compounds found in red meat” can have other downsides, she said, including “deleterious interactions with the gut microbiome.” Studies have also linked the risks ofcertain cancersandType 2 diabetesto heme iron, a form of the mineral that’s found only in animal tissue and is more easily absorbed than the iron in plants.
+
+The Meat Institute has argued that the link between meat and heart disease isn’t so clear. “The evidence implicating meat consumption in adverse cardiometabolic outcomes is of low quality,” making any links between the two “uncertain,” the group wrote ina reportlast year.
+
+Hull rejected that claim: “This is the same tactic the tobacco industry used to try to undermine the overwhelming, albeit largely observational, data demonstrating the grave dangers of smoking.” There’s now “extensive” evidence supporting “the benefits of a whole-food, plant-forward diet that reduces consumption of red meat and highly processed foods,” she said.
+
+In late March, theAmerican Heart Association issued new guidanceprioritizing plant-based protein over meat. TheAmerican College of Cardiology, theAmerican Diabetes Associationand theAcademy of Nutrition and Dieteticseach recommend more plant-forward eating and limited meat intake.
+
+Health experts say Americans typically get plenty of protein.
+
+“Most people are hitting their recommendations, by and large,” Hennessy said.
+
+Until recently, the recommended daily allowance was 0.8 grams of protein for every kilogram of body weight. Barring other dietary considerations, that meant a person weighing 150 pounds (68 kg) should aim to get around 54 grams a day. In the Kennedy-backeddietary guidelines, the stepped-up target is a range of 1.2-1.6 g/kg. That works out to roughly 82-109 grams for a 150-pound adult.
+
+Hennessy said that eating too much of any nutrient risks causing unwanted side effects. Excessive protein can stress the kidneys, cause dehydration and contribute to other problems.
+
+“Once you reach your personal maximum benefit based on your age, your activity level and your body weight, eating above that is actually going to cause harm. It’s not going to confer more benefits,” she said.
+
+Instead of leaning into red meat, Hennessy encourages eating more plant- and seafood-based protein, adding that these sources are where Americans tend to be lacking. Many nuts, legumes, whole grains and fish are not only protein-rich, they contain nutrients that steaks and pork chops don’t.
+
+Hull said that many common plant-based proteins are particularly high in fiber, which95% of Americans don’t get enough of, and they’regenerally associatedwithbetter overall health outcomesthan animal proteins.Her researchsuggests that increased consumption of certain plant-derived nutrients may help counter some negative effects of red meat and ultra-processed foods.
+
+Of course, lambchops may have a leg up on chickpeas for reasons other than health; in market research, taste has long fueled consumers’ carnivorism.But when restaurant menus say “Choose your protein” and then list their meat options, Hull said, it’s not only a misleading omission but a missed chance to promote these plant-based benefits.
+
+Nutrition fads may come and go, like the ’90s low-fat trend, but Hennessy said there’s still “a lot of work to do” to help consumers incorporate more plants into their diets — which wouldbenefit their healthas well asthe planet’s. It may “take a long time to shift the social norms,” she said.
+
+Jim Cusson, president of the retail branding agency Theory House that works extensively in the grocery space, said that Starbucks’ adding protein to its lattes should’ve signaled the peak of the protein craze.
+
+“I’m not so sure we’re quite there yet,” he said.
+
+With beef prices expected to keep climbing — they rosemore than 12%in March from the year before — more shoppers may grab cheaper cuts or swap in pork or poultry, Cusson said. But “you’ll see a shift down to those proteins probably before you get to the legumes, etc.,” he said.
+
+Even value-conscious shoppers are keeping meat and poultry in their carts; in the industry report, 68% called these items “non-negotiable or important when it comes to budget tradeoffs.” Beef comprised 70% of last year’s 6.8% jump in U.S. meat sales, which hit a record $112 billion, according to Circana data. (FMI, which represents grocers and their suppliers, declined to comment, pointing to itsstatementapplauding the new dietary guidelines.)
+
+One of Theory House’s clients is a beef seller that’s rolling out new packaging this month. Its 8-ounce “American-style, kobe-crafted” patties now feature a large callout highlighting their 38 grams of protein per serving. Cusson said the change initially struck him as unnecessary, but the company made a strong case.
+
+Going forward, he said, “every touchpoint with the consumer is going to be amplifying protein.”
+
+Rich Bellis is a journalist currently studying food systems at Vrije Universiteit Amsterdam. He previously held senior editor roles at NBC News and the Wall Street Journal.
+
+---
+
+TITLE: Woman suspected in 2020 murder arrested day after being added to FBI most-wanted list
+SOURCE: NBC (US only)
+URL: https://www.nbcnews.com/news/us-news/woman-suspected-2020-murder-arrested-day-added-fbi-wanted-list-rcna332276
+PUBLISHED: Fri, 17 Apr 2026 01:35:21 GMT
+
+A woman accused of fatally shooting a woman and wounding another in Missouri nearly six years ago was arrested in Florida this week, one day after she was placed on the FBI’s Ten Most Wanted Fugitives list, authorities said.
+
+Subscribe to read this story ad-free
+
+Get unlimited access to ad-free articles and exclusive content.
+
+KaShawn Nicola Roper was placed on the most-wanted list Tuesday, and a reward of up to $1 million was offered for information, the agency announced that day.
+
+She was arrested the next day in High Springs, around 20 miles northwest of Gainesville, by authorities acting on a tip from the announcement,the FBI said in a statement Wednesday.
+
+Roper is accused of killing a woman and wounding another when she fired into a car during an altercation in Kansas City, Missouri, in August 2020, authorities said.
+
+She was charged on state counts of second-degree murder, armed criminal action and unlawful use of a weapon, and in 2021 she was charged on a federal warrant with unlawful flight to avoid prosecution, Kansas City police said.
+
+Kansas City police responded around 3:35 a.m. on Aug. 23, 2020, to a hospital where two women who had been shot arrived in a private vehicle, Kansas City Police Chief Stacey Graves said at a news conference Wednesday.
+
+Jazmyn Henrion, 23, was pronounced dead at the hospital, and the other woman had injuries that were not life-threatening, Graves said.
+
+Roper was identified as the suspect, and she was charged 18 days later, on Sept. 10, Graves said.
+
+Police learned that Roper “quickly fled the Kansas City area immediately after the incident,” Graves said, but investigators continued to seek her arrest.
+
+“We have never forgotten,” Graves said at Wednesday’s news conference, which announced Roper’s placement on the FBI’s most-wanted list.
+
+Alachua County, Florida, online jail records showed that Roper was being held without bond Thursday.
+
+A voicemail was left with a Kansas City attorney listed as representing Roper in court records Thursday evening, but there was no immediate response.
+
+Phil Helsel is a reporter for NBC News.
+
+---
+
+TITLE: Acting ICE Director Todd Lyons is leaving the Department of Homeland Security
+SOURCE: NBC (US only)
+URL: https://www.nbcnews.com/politics/politics-news/acting-ice-director-todd-lyons-leaving-department-homeland-security-rcna332282
+PUBLISHED: Fri, 17 Apr 2026 00:28:27 GMT
+
+Acting ICE Director Todd Lyons, who oversaw the agency during tumultuous immigration crackdowns, is leaving his post next month, the head of the Department of Homeland Security said Thursday.
+
+Subscribe to read this story ad-free
+
+Get unlimited access to ad-free articles and exclusive content.
+
+"Thanks to his leadership, American communities are safer," Homeland Security Secretary Markwayne Mullin said in a statement. "We wish him luck on his next opportunity in the private sector."
+
+Lyons' last day will be May 31, Mullin said. He did not say why Lyons is leaving.
+
+Lyons has been the acting head during ICE’s controversial mass immigration crackdowns that targeted Democratic-run cities during the Trump administration.
+
+The crackdowns generated outrage and furious protests in the cities where they were conducted, and federal agents shot and killed two U.S. citizens in Minneapolis this year.
+
+President Donald Trump appointed Lyons acting director in March 2025, succeeding Caleb Vitello,who was reassigned. He appointed Mullin, a U.S. senator from Oklahoma and political ally, last month afterhe fired Kristi Noem. The Senateconfirmed Mullinon March 23.
+
+Trump promised large-scale deportations of people in the country illegally during his presidential campaign, but the mass crackdowns angered some who said agents were sweeping up long-standing residents rather than violent criminals.
+
+Ata congressional hearing in February, Lyons said ICE made 379,000 arrests during the first year of the Trump administration and removed over 475,000 people from the U.S.
+
+Lyons declined at the hearing to apologize for the fatal shootings of the two U.S. citizens,Renee GoodandAlex Pretti, who were killed in separate incidents in Minneapolis in January.
+
+White House border czar Tom Homan said Thursday that under Lyons’ leadership, “ICE achieved a record number of removals in the first year of this Administration, despite unprecedented challenges.”
+
+“I commend him for a distinguished law enforcement career and the countless contributions he has made to protect our country and advance its interests,” Homan said in an emailed statement.
+
+White House adviser Stephen Miller, an immigration hard-liner, said in a statement: “Todd is a phenomenal patriot and dedicated leader who has been at the center of President Trump’s historic efforts to secure our homeland and reverse the Democrats’ sinister border invasion.”
+
+Mullin did not say in his statement who will lead ICE.
+
+Laura Strickler is the senior investigative producer on the national security team where she produces television stories and writes for NBCNews.com.
+
+Phil Helsel is a reporter for NBC News.
+
+---
+
+
+
